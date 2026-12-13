@@ -1,0 +1,82 @@
+{
+  "approval_reference": "https://github.com/farhan-shafee/institutional-trading-sdet-lab/pull/42#issuecomment-7659475033",
+  "approved_source_commit": "e61b80a2b4eee6c736a2d4900a9272eecbb457b1",
+  "approved_source_tree": "10a22db5dce76c6ce95bc9298e38001e21552b09",
+  "historical_control_files": {
+    "contracts/fix-live-application-v1.json": "06df996f5e2aef8f682d6e9e452335563f4dfe0bc1b5ef9103c47c65908f0779",
+    "contracts/fix-session-runtime-v1.json": "7ac209fa48b7ef3194ad301984266a9c7b03708e36807c2bd51738f9866cc938",
+    "contracts/posttrade-native-v1.json": "bf22d4a71eee8b5a57e42b9f9012ba3df955a878321f4cd94135afc10fd9cf12",
+    "package-lock.json": "06cbdb8c860e42d2e2cf09e7473aae008a10a534a41e672072a9b376e0169f8c",
+    "package.json": "10574491f4210fb42693b8b18e43d8d96dd0293b0c9ff156ce20220be3ebd578",
+    "scripts/test-fix-live-application.py": "e03e7673399262e476925041533d6a841e7dac5c6ebc3e6d7bc06fa9ebbf0703",
+    "scripts/test-fix-session.py": "441a3323ca88fe35b950a5bace4683792572444cccdd8ac05216b56bf1cd75a4",
+    "scripts/test-fix-session.ts": "f3ba5333f0aa70ecb552ecbb43882df4b0282561dfd773d7a54669a9520b5e27",
+    "scripts/verify-fix-session-compatibility.ts": "4598dba079535feff10670ad5b8210bfb59192ed5a95707dac28fe5dd61fc8f2",
+    "scripts/verify-posttrade-journey.py": "4fe09b0d24f1e00d1a335f92ce5d7479a6a9086fab3299a93d69ed502f6d89c6",
+    "scripts/verify-posttrade-journey.ts": "b299075e18bb8b9864f1d319f6898e8abcac4a154af20cd513e42f31197628fd",
+    "test-data/fix44/runtime/bindings.json": "ab438193a20c8b0242ee8d8b3a2a3f0799599c9b2ddc2b7f3671bc82b3e6888d",
+    "test-data/fix44/runtime/manifest.json": "8d3c42f3b4be7f4a8234b9bcf275c93110f66d09d967a57f7b1467ec7d19e8ed",
+    "tests/fix-session/test_gate_controls.py": "e886a66d6899d77293207566944d5d50f079f6a16d2ad5d0193c63b919d1d2b5",
+    "tests/preservation-admission/test_admission.py": "ef9cfad65adbd19d526396f2d45022c74745bb41e071d493e82b897ae4dfcfd3",
+    "tests/preservation-v2/test_controls.py": "6a94fa56e3449ceac75c504227d596f2e842b76d7c55e43a2f8dad3fefd9ff4c",
+    "tests/preservation-v3-callers/test_v3_callers.py": "1ec65cbb9d6615cf991f421738e50dff269f7bacfd879abfd98ef27579c33b6e",
+    "tests/preservation-v3/test_v3_controls.py": "fa43db1a1922c0522e0d850a04ac88b6d7b9a1158df500579b2bc027b9f93bb8",
+    "tests/preservation-v4-callers/test_v4_callers.py": "bab6ad39e4fb3a0c22a475035a0ba75912f0b1ad4abafdffd85a41bfedb52b8d",
+    "tests/preservation-v4/test_v4_controls.py": "886e525820fef041248cd7ba579c037a1db8ff3afde6fcfbf84f53d281f6054b",
+    "tools/fix-session/Dockerfile": "fd48badf5afc54f0447be9d0a7d2157f7949cce68fa97d23e15415c1391f2f71",
+    "tools/fix-session/Dockerfile.dockerignore": "5c8fef1823145aa24b80ab3abf63d9509de8c2422b104bf95abc30d830c2d459",
+    "tools/fix-session/dependencies.lock.json": "d5a000a784ebb5f482e147724b60689afbbb9e81cc65d856afc3fa5a2e6a0ab4",
+    "tools/fix-session/gate.py": "3202a80b662c453903d0ae9d0a995d337daeb3438a7b108eb87e5b8ab3190942",
+    "tools/fix-session/java/pom.xml": "2e3e50bbac6fd7e3932eb53677762195c942247e42661cf92f03fdc94b5ff882",
+    "tools/fix-session/preflight.py": "b1e0e3d94f34051ede0d11f89a7f0a9060c8b767be50ead030c3e03b90385838",
+    "tools/fix-session/preservation-v2-source.zip": "484d01c4a404eae9726940ba1568682e084c87c96643497ceec546bacecdfe3a",
+    "tools/fix-session/preservation-v2.json": "d9bc9d63bdf286952fb009a4d478a3d714678705ceec03b15741ad73783649e9",
+    "tools/fix-session/preservation-v3-source.zip": "4322f1a1c6aa97b228e72f7331a6eb4f7beee12fec67d27854e8fcc060bb8f30",
+    "tools/fix-session/preservation-v3.json": "2950d631d256e715935938bbc253af92aaa565537a48e79bcadf7630037d00ab",
+    "tools/fix-session/preservation-v4.json": "fa6482ffc5d171a0cb22590ae220e9509a69c92f0fceea24863d85b7f4e7b2f5",
+    "tools/fix-session/preservation.json": "d75f72090bafb12f51990bbe8e95aaba5a72c014fed291a3a8199c2303fc5f07",
+    "tools/fix-session/preservation_controls.py": "bcdeb5a5bec3450cdcb8a1daad38687cf62f9d4f003865e16bd6f0e511e845b8",
+    "tools/fix-session/preservation_v2.py": "cb4a2c93c94266c2fc1e683c397227a3de4a2521e42bd9398210b8bb195e93b3",
+    "tools/fix-session/preservation_v3.py": "77310e4964094884fb071233a84f6c0f1085adf4d92ff11428a2c2be7c30152e",
+    "tools/fix-session/preservation_v3_controls.py": "521467d69ca6248ecf14272c10f3b611aaeb6653b6a00bf9330ddcbd0cca62d1",
+    "tools/fix-session/preservation_v4.py": "6e6e91a7588c165183972dc9573bf2054521d85ea5a0b478b6d745aa2a75cd75",
+    "tools/fix-session/preservation_v4_controls.py": "5ab64791a184c42475d8063aba8547dcae5b972142aac1053354cb73beedc80f",
+    "verification/fix-peer/go/go.mod": "ee237d633b8460099abaf11b9413cab6d99b54169304e2feac7a0f24e020a7ac",
+    "verification/fix-peer/go/go.sum": "b60f304d8734e1f00e046b253eba8a4a6d150eab4d5009982dfcc5791981f833",
+    "verification/vendor/quickfix/FIX44.xml": "a82655b54363aa9c6d1b2f21f294f1198c0d7125d7b44c26d93d3179f3358425"
+  },
+  "historical_v4_fixture": {
+    "file": "tools/fix-session/preservation-v4-source.zip",
+    "files": {
+      "app/public/index.html": "45802e9001b02c26983fefc9ab3a66e4c4dd4634199ac2c92e5a6f6b9cd1de0b",
+      "package-lock.json": "06cbdb8c860e42d2e2cf09e7473aae008a10a534a41e672072a9b376e0169f8c",
+      "package.json": "10574491f4210fb42693b8b18e43d8d96dd0293b0c9ff156ce20220be3ebd578",
+      "scripts/test-fix-live-application.py": "e03e7673399262e476925041533d6a841e7dac5c6ebc3e6d7bc06fa9ebbf0703",
+      "scripts/test-fix-session.py": "441a3323ca88fe35b950a5bace4683792572444cccdd8ac05216b56bf1cd75a4",
+      "scripts/verify-posttrade-journey.py": "4fe09b0d24f1e00d1a335f92ce5d7479a6a9086fab3299a93d69ed502f6d89c6",
+      "scripts/verify-posttrade-journey.ts": "b299075e18bb8b9864f1d319f6898e8abcac4a154af20cd513e42f31197628fd",
+      "tests/fix-session/test_gate_controls.py": "e886a66d6899d77293207566944d5d50f079f6a16d2ad5d0193c63b919d1d2b5",
+      "tests/ui/login.spec.ts": "99d8d4097ebed189d7c3a9f9ef18b703f81fcfd6b354774749ca3af47cb25ecf",
+      "tools/fix-session/Dockerfile": "fd48badf5afc54f0447be9d0a7d2157f7949cce68fa97d23e15415c1391f2f71"
+    },
+    "sha256": "9868759c31c03b5d12ccaf899bdca9e4b0c3b2a9563f6d42ca5a06ee95130bca"
+  },
+  "prior_contract_sha256": "fa6482ffc5d171a0cb22590ae220e9509a69c92f0fceea24863d85b7f4e7b2f5",
+  "replacements": {
+    "app/public/index.html": {
+      "approved_sha256": "45802e9001b02c26983fefc9ab3a66e4c4dd4634199ac2c92e5a6f6b9cd1de0b",
+      "sha256": "2a1a0c093f3e6e9f2c8349c61905ec36effd0c795daf0425f1396e3d64025b80"
+    },
+    "package-lock.json": {
+      "approved_sha256": "06cbdb8c860e42d2e2cf09e7473aae008a10a534a41e672072a9b376e0169f8c",
+      "sha256": "50a11dc6e252409b1ff47f4fae1d43d5825499a74adcd0fc3dc98a45cdf66548"
+    },
+    "tests/ui/login.spec.ts": {
+      "approved_sha256": "99d8d4097ebed189d7c3a9f9ef18b703f81fcfd6b354774749ca3af47cb25ecf",
+      "sha256": "1f5dc40d04e4279bfe86129e1a60fd4ea517002009a8e84943a7312cccb79378"
+    }
+  },
+  "reviewed_package_manifest_sha256": "6364a045e2de9ff2d06e62a42dc282f502f673ea69798bb6dd49fa8fc41fb51c",
+  "scope": "public-showcase-qa-exact-source-v1",
+  "version": 5
+}

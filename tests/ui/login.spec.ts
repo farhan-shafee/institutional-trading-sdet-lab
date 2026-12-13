@@ -4,6 +4,14 @@ import { ordersResponseSchema } from '../../app/domain/schemas.js';
 import { credentials } from '../../test-data/fixtures/reference-data.js';
 
 // These tests intentionally use built-in page/request/context, with no pre-auth fixture.
+
+test('signed-out API status distinguishes untested connectivity from a request failure', async ({
+  page,
+}) => {
+  await page.goto('/');
+  await expect(page.locator('#session-state')).toHaveText('Session: signed out');
+  await expect(page.locator('#api-state')).toHaveText('API: awaiting first request');
+});
 test('successful login opens the isolated order blotter', async ({ page, request }) => {
   const loginPage = new LoginPage(page);
   await loginPage.goto();
